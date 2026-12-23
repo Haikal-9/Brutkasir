@@ -2,13 +2,7 @@
 
 Aplikasi kasir offline untuk kedai kopi, dibuat dengan React Native (Expo). Tampilannya bergaya **brutalism**: border tebal, bayangan keras tanpa blur, dan huruf kapital, dengan palet **espresso + karamel**. Semua data (menu, foto, transaksi, PIN, rekening, QRIS) tersimpan di HP, jadi aplikasi jalan **tanpa internet**.
 
-> Project UAS — [isi nama mata kuliah / kampus / nama kamu]
-
-## Screenshot
-
-| Login | Beranda | Bayar | Produk | Laporan |
-|---|---|---|---|---|
-| ![Login](docs/screenshots/login.png) | ![Beranda](docs/screenshots/beranda.png) | ![Bayar](docs/screenshots/bayar.png) | ![Produk](docs/screenshots/produk.png) | ![Laporan](docs/screenshots/laporan.png) |
+> Project UAS — [Pemograman Berbasis Mobile/Universitas Garut/Moch Haikal Ilham Mahendra]
 
 ## Unduh APK
 
@@ -114,7 +108,3 @@ Profil `preview` di `eas.json` diatur agar hasilnya berupa `.apk`. Setelah seles
 - **Tidak ada cara reset PIN** (aplikasi offline). Kalau lupa PIN, satu-satunya jalan adalah menghapus data aplikasi.
 - Tombol CETAK belum terhubung ke printer. Saat ini hanya menyimpan transaksi dan menampilkan konfirmasi. Struk bisa dibagikan lewat tombol BAGIKAN.
 - Tulisan metode bayar "QRISH" mengikuti desain awal.
-
-## Lisensi
-
-Lihat file [LICENSE](LICENSE).
